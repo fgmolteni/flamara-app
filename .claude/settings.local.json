@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(cp \"C:/Users/Adm/.claude/projects/X--proyectos-Github-flamara-app--claude-worktrees-jolly-edison-5c3b8a/df70fda1-6505-4d1a-9c41-93b823b6e6cb/tool-results/webfetch-1777166865061-ol0yr5.bin\" /tmp/design.gz)",
+      "Bash(gunzip -c /tmp/design.gz)",
+      "Read(//tmp/**)",
+      "Bash(tar -xf /tmp/design_extracted -C /tmp/)",
+      "Bash(npm create *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(cp /tmp/flamara-pixel/eslint.config.js /tmp/flamara-pixel/index.html /tmp/flamara-pixel/package.json /tmp/flamara-pixel/vite.config.js \"X:/proyectos/Github/flamara-app/.claude/worktrees/jolly-edison-5c3b8a/\")",
+      "Bash(cp -r /tmp/flamara-pixel/public /tmp/flamara-pixel/src \"X:/proyectos/Github/flamara-app/.claude/worktrees/jolly-edison-5c3b8a/\")",
+      "Bash(npm install *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git add *)"
+    ]
+  }
+}
